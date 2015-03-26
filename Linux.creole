@@ -1,0 +1,41 @@
+[[linuxcheats|Link to usefull linux commands]]
+
+== Install Mercurial ==
+
+sudo apt-get install mercurial
+
+== Install Vpn Cisco Client ==
+
+sudo apt-get install network-manager-vpnc
+
+== Install Easy_install ==
+
+sudo apt-get install python-setuptools python-dev build-essential
+
+== Install GCC ==
+
+sudo apt-get install build-essential
+
+
+== Install libaio ==
+sudo apt-get install libaio-dev
+
+
+== Install psycopg2 ==
+
+=== For virtual env ===
+
+First you need to install the libraries that psycopg need, the equvalent of instant client for Oracle.
+Most simple is to install 
+
+sudo apt-get install postgresql  libpq-dev
+
+=== For global system ===
+
+
+On ubuntu : sudo apt-get install python-psycopg2
+
+
+=== Screencast with ffmpeg ===
+
+ ffmpeg -f alsa -i pulse -ab 192 -acodec pcm_s16le -f x11grab -s 1024x768 -r 25 -i :0.0 -sameq output.mkv
